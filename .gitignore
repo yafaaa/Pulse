@@ -1,0 +1,16 @@
+cd ~/pulse
+cat << 'EOF' > .gitignore
+# Compiled binary
+pulse
+*.exe
+
+# SQLite database files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+EOF
+
+git init
+git add .
+git commit -m "chore: baseline standalone pulse module before package refactor"
